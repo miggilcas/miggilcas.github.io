@@ -17,3 +17,5 @@ featured: true
 
 - Responsable de la carga de pago visual y térmica (Workswell WIRIS Pro) para la inspección de tuberías.
 - La integré con los sistemas de los socios: una interfaz de realidad virtual y el envío de imágenes y vídeo a los algoritmos de detección de defectos.
+
+**Vídeo:** [experimento de inspección visual](https://simar-project.eu/wp-content/uploads/2025/10/SIMAR_VISUAL-TEST.mp4) en la [web de SIMAR](https://simar-project.eu/multimedia/).

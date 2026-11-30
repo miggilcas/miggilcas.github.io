@@ -16,3 +16,5 @@ featured: true
 
 - Responsible for the dual visual/thermal payload (Workswell WIRIS Pro) for pipeline inspection.
 - Integrated it with the partners' systems: a VR interface and the delivery of images and video to defect-detection algorithms.
+
+**Video:** [visual inspection experiment](https://simar-project.eu/wp-content/uploads/2025/10/SIMAR_VISUAL-TEST.mp4) on the [SIMAR website](https://simar-project.eu/multimedia/).

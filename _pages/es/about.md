@@ -36,6 +36,6 @@ Desarrollo autonomía para robots aéreos que tiene que funcionar fuera del labo
 
 En 2026 hice una estancia de seis meses como investigador visitante en el [Agile Robotics and Perception Lab (ARPL)](https://arplaboratory.github.io/) del profesor Giuseppe Loianno, en UC Berkeley. Allí trabajé en **autonomía guiada por lenguaje**: que los LLMs y VLMs generen y fundamenten las misiones que ejecutan los robots aéreos.
 
-Me interesa combinar el razonamiento de los modelos fundacionales (LLMs, VLMs, VLAs) con una toma de decisiones interpretable y verificable, y el vuelo ágil guiado por percepción.
+Me interesa combinar el razonamiento de los modelos fundacionales (LLMs, VLMs, VLAs) con una ejecución de misiones interpretable y verificable, y el vuelo ágil guiado por percepción.
 
-Fuera del laboratorio: artes marciales desde los cinco años (competí en kárate a nivel nacional e internacional de los 8 a los 17), guitarra y música en directo.
+Fuera del laboratorio: artes marciales desde los cinco años (Kenpo kárate hasta 2018, compitiendo a nivel nacional e internacional de los 8 a los 17, y kárate desde entonces), guitarra y música en directo.
