@@ -9,7 +9,7 @@ lang_ref: resisto
 permalink: /projects/resisto/
 ---
 
-**Project:** RESISTO (Spanish national project, Red.es / ERDF) · **Partner:** e-Distribución
+**Project:** [RESISTO](https://www.edistribucion.com/es/innovacion-nuevas-tecnologias/Proyecto_RESISTO.html) (Spanish national project, Red.es / ERDF) · **Partner:** e-Distribución
 
 **My role**
 

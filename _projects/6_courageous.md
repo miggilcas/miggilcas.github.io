@@ -9,7 +9,7 @@ lang_ref: courageous
 permalink: /projects/courageous/
 ---
 
-**Project:** COURAGEOUS (EU Internal Security Fund – Police, GA 101034655)
+**Project:** [COURAGEOUS](https://courageous-isf.eu/) (EU Internal Security Fund – Police, GA 101034655)
 
 **My role**
 

@@ -10,7 +10,7 @@ lang_ref: resisto
 permalink: /es/projects/resisto/
 ---
 
-**Proyecto:** RESISTO (proyecto nacional, Red.es / FEDER) · **Socio:** e-Distribución
+**Proyecto:** [RESISTO](https://www.edistribucion.com/es/innovacion-nuevas-tecnologias/Proyecto_RESISTO.html) (proyecto nacional, Red.es / FEDER) · **Socio:** e-Distribución
 
 **Mi papel**
 

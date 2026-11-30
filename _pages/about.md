@@ -28,7 +28,7 @@ lang_ref: home
 journey: true
 ---
 
-I build autonomy for aerial robots that has to work outside the lab. My PhD at the GRVC Robotics Lab (University of Seville), advised by Prof. Guillermo Heredia and Prof. Aníbal Ollero, develops **Behavior Tree–based architectures** that take UAVs from atomic behaviors to complete, reactive missions, with emergency handling built in and the same tree running unchanged on DJI, PX4 and ArduPilot platforms. I have deployed these systems in field campaigns for power-line, bridge and pipeline inspection within EU projects such as AERIAL-CORE, OMICRON and SIMAR.
+I build autonomy for aerial robots that has to work outside the lab. My PhD at the GRVC Robotics Lab (University of Seville), advised by Prof. Guillermo Heredia and Prof. Aníbal Ollero and mentored by Dr. Iván Maza, develops **Behavior Tree–based architectures** that take UAVs from atomic behaviors to complete, reactive missions, with emergency handling built in and the same tree running unchanged on DJI, PX4 and ArduPilot platforms. I have deployed these systems in field campaigns for power-line, bridge and pipeline inspection within projects such as [AERIAL-CORE](https://aerial-core.eu), [OMICRON](https://cordis.europa.eu/project/id/955269), [SIMAR](https://cordis.europa.eu/project/id/101070604) and [RESISTO](https://www.edistribucion.com/es/innovacion-nuevas-tecnologias/Proyecto_RESISTO.html).
 
 In 2026 I spent six months as a visiting researcher at Prof. Giuseppe Loianno's [Agile Robotics and Perception Lab (ARPL)](https://arplaboratory.github.io/) at UC Berkeley, working on **language-driven autonomy**: letting LLMs and VLMs generate and ground the missions that aerial robots execute.
 
