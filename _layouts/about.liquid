@@ -51,7 +51,7 @@ layout: default
           <div class="mg-project-num">{{ forloop.index | prepend: '0' }}</div>
           {% if project.img %}
             <a class="mg-project-media" href="{{ project.url | relative_url }}">
-              <img src="{{ project.img | relative_url }}" alt="{{ project.title }}" loading="lazy">
+              <img src="{{ project.img | relative_url }}" alt="{{ project.title }}" loading="lazy"{% if project.img_fit == "contain" %} class="fit-contain"{% endif %}>
             </a>
           {% endif %}
           <div class="mg-project-body">

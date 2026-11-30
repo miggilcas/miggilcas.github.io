@@ -631,3 +631,8 @@ html[data-theme="dark"] .affil-logos .logo-dark {
     margin-bottom: 6px;
   }
 }
+
+.mg-project-media img.fit-contain {
+  object-fit: contain;
+  background: #fff;
+}

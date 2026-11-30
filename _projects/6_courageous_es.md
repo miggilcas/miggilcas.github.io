@@ -9,6 +9,7 @@ lang: es
 lang_ref: courageous
 permalink: /es/projects/courageous/
 img: assets/img/projects/courageous_card.jpg
+img_fit: contain
 ---
 
 **Proyecto:** [COURAGEOUS](https://courageous-isf.eu/) (EU Internal Security Fund – Police, GA 101034655)

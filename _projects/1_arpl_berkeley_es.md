@@ -10,6 +10,7 @@ lang_ref: arpl_berkeley
 permalink: /es/projects/arpl_berkeley/
 featured: true
 img: assets/img/projects/arpl_card.jpg
+img_fit: contain
 ---
 
 **Dónde:** [Agile Robotics and Perception Lab (ARPL)](https://arplaboratory.github.io/), UC Berkeley · **Anfitrión:** Prof. Giuseppe Loianno · **Cuándo:** febrero–julio de 2026
