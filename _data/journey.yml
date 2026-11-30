@@ -19,6 +19,7 @@ es:
 
 stages:
   - shape: circuit
+    logos: [us]
     step: "01"
     index: { en: "01 / BSc", es: "01 / GRADO" }
     name: { en: "Univ. of Seville<br>BSc Robotics Eng.", es: "Univ. de Sevilla<br>Grado en Robótica" }
@@ -35,6 +36,7 @@ stages:
       en: "Internship at ALTER Technology · 2022<br>V&amp;V roadmap for UAS in the EASA Specific category (SAIL III–IV)"
       es: "Prácticas en ALTER Technology · 2022<br>Hoja de ruta de V&amp;V de UAS en la categoría específica de EASA (SAIL III–IV)"
   - shape: neural
+    logos: [us]
     step: "03"
     index: { en: "03 / MSc", es: "03 / MÁSTER" }
     name: { en: "Univ. of Seville<br>MSc in AI", es: "Univ. de Sevilla<br>Máster en IA" }
@@ -51,6 +53,7 @@ stages:
       en: "Research Assistant, AICIA · 2022–2023<br>Heterogeneous fleets for power-line inspection (EU AERIAL-CORE)"
       es: "Asistente de investigación, AICIA · 2022–2023<br>Flotas heterogéneas para inspección de líneas eléctricas (EU AERIAL-CORE)"
   - shape: tree
+    logos: [us, grvc]
     step: "05"
     index: { en: "05 / PhD", es: "05 / DOCTORADO" }
     name: { en: "GRVC, Univ. of Seville<br>PhD (Present)", es: "GRVC, Univ. de Sevilla<br>Doctorado (actual)" }
@@ -59,6 +62,7 @@ stages:
       en: "PhD candidate, GRVC Robotics Lab · 2023–present<br>FPI fellowship · Field missions on bridges, pipelines and power lines"
       es: "Doctorando, GRVC Robotics Lab · 2023–actualidad<br>Contrato FPI · Misiones en campo en puentes, tuberías y líneas eléctricas"
   - shape: drone_llm
+    logos: [berkeley, arpl]
     step: "06"
     index: { en: "06 / UC BERKELEY", es: "06 / UC BERKELEY" }
     name: { en: "UC Berkeley<br>Visiting Researcher", es: "UC Berkeley<br>Investigador visitante" }

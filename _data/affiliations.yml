@@ -1,0 +1,5 @@
+# Logo strip on the home page (shown when the page sets logo_strip: true).
+- { name: University of Seville, logo: us, url: "https://www.us.es/" }
+- { name: GRVC Robotics Lab, logo: grvc, url: "https://grvc.us.es/" }
+- { name: UC Berkeley, logo: berkeley, url: "https://www.berkeley.edu/" }
+- { name: Agile Robotics and Perception Lab, logo: arpl, url: "https://arplaboratory.github.io/" }

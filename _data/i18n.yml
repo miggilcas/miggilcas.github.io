@@ -20,6 +20,7 @@ en:
   read_more: Read more
   email_label: Email
   profiles_label: Profiles
+  affiliations: Affiliations
 es:
   home: /es/
   about: sobre mí
@@ -41,3 +42,4 @@ es:
   read_more: Leer más
   email_label: Email
   profiles_label: Perfiles
+  affiliations: Afiliaciones

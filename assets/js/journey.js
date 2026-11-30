@@ -231,6 +231,13 @@
     var s = stages[i];
     caption.classList.add("jr-fade");
     setTimeout(function () {
+      var lg = caption.querySelector(".jr-logos");
+      var base = root.getAttribute("data-logos") || "/assets/img/logos/";
+      lg.innerHTML = (s.logos || [])
+        .map(function (n) {
+          return '<img class="logo-light" src="' + base + n + '_t.png" alt="">' + '<img class="logo-dark" src="' + base + n + '_white.png" alt="">';
+        })
+        .join("");
       caption.querySelector(".jr-index").innerHTML = s.index[lang];
       caption.querySelector("h2").innerHTML = s.title[lang];
       caption.querySelector(".jr-context").innerHTML = s.context[lang];

@@ -98,6 +98,20 @@ layout: default
     </section>
   {% endif %}
 
+  {% if page.logo_strip %}
+    <section class="mg-logo-strip" aria-label="{{ t.affiliations }}">
+      <div class="mg-subhead"><span>{{ t.affiliations }}</span></div>
+      <div class="mg-logo-row">
+        {% for a in site.data.affiliations %}
+          <a href="{{ a.url }}" title="{{ a.name }}">
+            <img class="logo-light" src="{{ '/assets/img/logos/' | append: a.logo | append: '_t.png' | relative_url }}" alt="{{ a.name }}">
+            <img class="logo-dark" src="{{ '/assets/img/logos/' | append: a.logo | append: '_white.png' | relative_url }}" alt="{{ a.name }}">
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
   <!-- 04 / Contact -->
   {% if page.social %}
     <section class="mg-section" id="contact">

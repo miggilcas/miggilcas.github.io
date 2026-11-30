@@ -558,21 +558,62 @@ ul.affil i {
   gap: 10px;
   margin: 4px 0 12px;
 }
-.affil-logos a {
+/* Light/dark logo swap (global) */
+.logo-dark {
+  display: none !important;
+}
+html[data-theme="dark"] .logo-light {
+  display: none !important;
+}
+html[data-theme="dark"] .logo-dark {
+  display: inline-block !important;
+}
+/* Small logos at the start of each affiliation line */
+.ilogos {
   display: inline-flex;
   align-items: center;
-  height: 40px;
+  gap: 6px;
+  margin-right: 6px;
+  vertical-align: -3px;
 }
-.affil-logos img {
-  height: 34px;
+.ilogo {
+  height: 18px;
   width: auto;
 }
-.affil-logos .logo-dark,
-html[data-theme="dark"] .affil-logos .logo-light {
-  display: none;
+/* Logos in the journey caption */
+.jr-logos {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 30px;
+  margin-bottom: 10px;
 }
-html[data-theme="dark"] .affil-logos .logo-dark {
-  display: inline;
+.jr-logos img {
+  height: 28px;
+  width: auto;
+}
+/* Affiliations strip before Contact: grey, colour on hover */
+.mg-logo-strip {
+  margin-top: 56px;
+}
+.mg-logo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 36px;
+}
+.mg-logo-row img {
+  height: 40px;
+  width: auto;
+  filter: grayscale(1);
+  opacity: 0.7;
+  transition:
+    filter 0.2s ease,
+    opacity 0.2s ease;
+}
+.mg-logo-row a:hover img {
+  filter: none;
+  opacity: 1;
 }
 .mg-hobby {
   display: flex;
