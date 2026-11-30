@@ -422,3 +422,69 @@ ul.affil i {
     transition: none;
   }
 }
+
+/* Explicit contact block */
+.mg-contact-row {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 24px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--mg-rule);
+  font-size: 16px;
+}
+.mg-contact-label {
+  font: 13px var(--mg-mono);
+  color: var(--mg-sub);
+  padding-top: 3px;
+}
+.mg-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+.mg-contact-note {
+  margin-top: 14px;
+  color: var(--mg-sub);
+}
+@media (max-width: 540px) {
+  .mg-contact-row {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+/* HTML CV page (Raúl-style entries: date | title / organization) */
+.mg-cv h2 {
+  font-size: 13px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--global-theme-color);
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 12px;
+  margin: 40px 0 8px;
+}
+.mg-cv .cv-entry {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--global-divider-color);
+  line-height: 1.55;
+}
+.mg-cv .cv-date {
+  font-size: 13.5px;
+  opacity: 0.7;
+  padding-top: 2px;
+}
+.mg-cv ul {
+  margin: 6px 0 0;
+  padding-left: 1.1em;
+}
+@media (max-width: 540px) {
+  .mg-cv .cv-entry {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

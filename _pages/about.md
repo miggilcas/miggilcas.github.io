@@ -33,3 +33,5 @@ I build autonomy for aerial robots that has to work outside the lab. My PhD at t
 In 2026 I spent six months as a visiting researcher at Prof. Giuseppe Loianno's [Agile Robotics and Perception Lab (ARPL)](https://arplaboratory.github.io/) at UC Berkeley, working on **language-driven autonomy**: letting LLMs and VLMs generate and ground the missions that aerial robots execute.
 
 I'm interested in combining the reasoning of foundation models (LLMs, VLMs, VLAs) with interpretable, verifiable decision-making, and in perception-driven agile flight.
+
+Outside the lab: martial arts since I was five (I competed in karate at national and international level from age 8 to 17), guitar, and live music.

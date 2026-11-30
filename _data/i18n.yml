@@ -18,6 +18,8 @@ en:
   all_publications: All publications
   full_timeline: Full timeline
   read_more: Read more
+  email_label: Email
+  profiles_label: Profiles
 es:
   home: /es/
   about: sobre mí
@@ -37,3 +39,5 @@ es:
   all_publications: Todas las publicaciones
   full_timeline: Todas las noticias
   read_more: Leer más
+  email_label: Email
+  profiles_label: Perfiles

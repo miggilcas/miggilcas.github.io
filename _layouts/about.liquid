@@ -97,9 +97,20 @@ layout: default
   {% if page.social %}
     <section class="mg-section" id="contact">
       <div class="mg-section-head"><span>04 / {{ t.section_contact }}</span></div>
-      <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
-        <div class="contact-note">{{ page.contact_note | default: site.contact_note }}</div>
+      <div class="mg-contact">
+        <div class="mg-contact-row">
+          <span class="mg-contact-label">{{ t.email_label }}</span>
+          <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+        </div>
+        <div class="mg-contact-row">
+          <span class="mg-contact-label">{{ t.profiles_label }}</span>
+          <span class="mg-contact-links">
+            <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
+            <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+            <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">LinkedIn</a>
+          </span>
+        </div>
+        <p class="mg-contact-note">{{ page.contact_note | default: site.contact_note }}</p>
       </div>
     </section>
   {% endif %}

@@ -2,16 +2,16 @@
 # shape: circuit | document | neural | swarm | tree | drone_llm (drawn in assets/js/journey.js)
 en:
   eyebrow: "MIGUEL GIL-CASTILLA / AERIAL ROBOTICS RESEARCHER"
-  title_a: "From Circuits"
-  title_b: "to Autonomous Flight."
+  title_a: "Autonomy That"
+  title_b: "Leaves the Lab."
   subtitle: "Decision-making for aerial robots, from the lab to the field"
   footer: "ELECTRONICS / AI / CERTIFICATION / FIELD ROBOTICS / AUTONOMY"
   pause: "Pause"
   play: "Play"
 es:
   eyebrow: "MIGUEL GIL-CASTILLA / INVESTIGADOR EN ROBÓTICA AÉREA"
-  title_a: "De los circuitos"
-  title_b: "al vuelo autónomo."
+  title_a: "Autonomía que"
+  title_b: "sale del laboratorio."
   subtitle: "Toma de decisiones para robots aéreos, del laboratorio al campo"
   footer: "ELECTRÓNICA / IA / CERTIFICACIÓN / ROBÓTICA DE CAMPO / AUTONOMÍA"
   pause: "Pausa"
