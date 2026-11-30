@@ -13,4 +13,4 @@ permalink: /projects/courageous/
 
 **My role**
 
-- Part of the red team: provided and flew UAVs with heterogeneous autopilots, simulating border-intrusion scenarios to evaluate how reliably counter-UAS systems detect them.
+- Part of the attacking team: provided and flew UAVs with heterogeneous autopilots, simulating border intrusions to evaluate how reliably counter-UAS systems detect them.

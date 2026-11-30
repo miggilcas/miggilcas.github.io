@@ -6,7 +6,6 @@ subtitle: >
   <ul class="affil">
   <li><i class="fa-solid fa-graduation-cap"></i> Doctorando · <a href="https://grvc.us.es/">GRVC Robotics Lab</a>, Universidad de Sevilla</li>
   <li><i class="fa-solid fa-flask"></i> Investigador visitante · <a href="https://arplaboratory.github.io/">ARPL</a>, UC Berkeley (2026)</li>
-  <li><i class="fa-solid fa-briefcase"></i> Prácticas · ALTER Technology (2022)</li>
   </ul>
   <div class="tags"><span>Robótica aérea</span><span>Behavior Trees</span><span>Modelos fundacionales en robótica</span><span>Sistemas multi-UAV</span><span>Robótica de campo</span></div>
 

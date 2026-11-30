@@ -14,4 +14,4 @@ permalink: /es/projects/courageous/
 
 **Mi papel**
 
-- Formé parte del equipo rojo: aporté y piloté UAVs con distintos autopilotos, simulando intrusiones fronterizas para evaluar la fiabilidad de los sistemas de detección anti-drones.
+- Formé parte del equipo atacante: aporté y piloté UAVs con distintos autopilotos, simulando intrusiones fronterizas para evaluar la fiabilidad de los sistemas de detección anti-drones.

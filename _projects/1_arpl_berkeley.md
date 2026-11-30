@@ -15,6 +15,5 @@ featured: true
 **My role**
 
 - Worked on language-driven autonomy: letting LLMs and VLMs generate and ground the missions that aerial robots execute, validated in real-world flights.
-- Developed the ARPL backend of my ROS 2 Behavior Tree execution layer.
 
 _More details coming soon._

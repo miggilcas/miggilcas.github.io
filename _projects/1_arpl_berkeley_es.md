@@ -16,6 +16,5 @@ featured: true
 **Mi papel**
 
 - Trabajé en autonomía guiada por lenguaje: que los LLMs y VLMs generen y fundamenten las misiones que ejecutan los robots aéreos, validado con vuelos reales.
-- Desarrollé el backend para ARPL de mi capa de ejecución de Behavior Trees en ROS 2.
 
 _Más detalles próximamente._

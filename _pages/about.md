@@ -6,7 +6,6 @@ subtitle: >
   <ul class="affil">
   <li><i class="fa-solid fa-graduation-cap"></i> PhD Candidate · <a href="https://grvc.us.es/">GRVC Robotics Lab</a>, University of Seville</li>
   <li><i class="fa-solid fa-flask"></i> Visiting Researcher · <a href="https://arplaboratory.github.io/">ARPL</a>, UC Berkeley (2026)</li>
-  <li><i class="fa-solid fa-briefcase"></i> Intern · ALTER Technology (2022)</li>
   </ul>
   <div class="tags"><span>Aerial Robotics</span><span>Behavior Trees</span><span>Foundation Models for Robotics</span><span>Multi-UAV Systems</span><span>Field Robotics</span></div>
 
