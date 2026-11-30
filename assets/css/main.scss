@@ -561,15 +561,18 @@ ul.affil i {
 .affil-logos a {
   display: inline-flex;
   align-items: center;
-  height: 44px;
-  padding: 6px 10px;
-  background: #fff;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 8px;
+  height: 40px;
 }
 .affil-logos img {
-  height: 30px;
+  height: 34px;
   width: auto;
+}
+.affil-logos .logo-dark,
+html[data-theme="dark"] .affil-logos .logo-light {
+  display: none;
+}
+html[data-theme="dark"] .affil-logos .logo-dark {
+  display: inline;
 }
 .mg-hobby {
   display: flex;
@@ -587,4 +590,44 @@ ul.affil i {
 }
 .mg-hobby p {
   margin: 0;
+}
+
+/* Mobile: selected work rows look like publication entries (thumbnail + text) */
+@media (max-width: 767px) {
+  .mg-project,
+  .mg-project.has-media {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+    padding: 18px 0;
+  }
+  .mg-project-num {
+    display: none;
+  }
+  .mg-project.has-media .mg-project-media {
+    grid-column: 1;
+    grid-row: 1;
+    order: 0;
+  }
+  .mg-project.has-media .mg-project-body {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .mg-project:not(.has-media) .mg-project-body {
+    grid-column: 1 / -1;
+  }
+  .mg-project-media img {
+    aspect-ratio: 1 / 1;
+    border-radius: 6px;
+  }
+  .mg-project h3 {
+    font-size: 18px;
+  }
+  .mg-project .mg-rule {
+    margin: 8px 0;
+  }
+  .mg-project p {
+    font-size: 13.5px;
+    margin-bottom: 6px;
+  }
 }
