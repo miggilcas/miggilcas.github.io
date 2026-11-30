@@ -7,6 +7,7 @@ category: research
 related_publications: false
 lang_ref: courageous
 permalink: /projects/courageous/
+img: assets/img/projects/courageous_card.jpg
 ---
 
 **Project:** [COURAGEOUS](https://courageous-isf.eu/) (EU Internal Security Fund – Police, GA 101034655)

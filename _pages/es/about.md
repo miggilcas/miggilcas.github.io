@@ -7,6 +7,7 @@ subtitle: >
   <li><i class="fa-solid fa-graduation-cap"></i> Doctorando · <a href="https://grvc.us.es/">GRVC Robotics Lab</a>, Universidad de Sevilla</li>
   <li><i class="fa-solid fa-flask"></i> Investigador visitante · <a href="https://arplaboratory.github.io/">ARPL</a>, UC Berkeley (2026)</li>
   </ul>
+  <div class="affil-logos"><a href="https://www.us.es/" title="University of Seville"><img src="/assets/img/logos/us.png" alt="University of Seville"></a><a href="https://grvc.us.es/" title="GRVC Robotics Lab"><img src="/assets/img/logos/grvc.png" alt="GRVC Robotics Lab"></a><a href="https://www.berkeley.edu/" title="UC Berkeley"><img src="/assets/img/logos/berkeley.png" alt="UC Berkeley"></a><a href="https://arplaboratory.github.io/" title="Agile Robotics and Perception Lab"><img src="/assets/img/logos/arpl.png" alt="ARPL"></a></div>
   <div class="tags"><span>Robótica aérea</span><span>Behavior Trees</span><span>Modelos fundacionales en robótica</span><span>Sistemas multi-UAV</span><span>Robótica de campo</span></div>
 
 profile:
@@ -38,4 +39,4 @@ En 2026 hice una estancia de seis meses como investigador visitante en el [Agile
 
 Me interesa combinar el razonamiento de los modelos fundacionales (LLMs, VLMs, VLAs) con una ejecución de misiones interpretable y verificable, y el vuelo ágil guiado por percepción.
 
-Fuera del laboratorio: artes marciales desde los cinco años (Kenpo kárate hasta 2018, compitiendo a nivel nacional e internacional de los 8 a los 17, y kárate desde entonces), guitarra y música en directo.
+<div class="mg-hobby"><img src="/assets/img/karate.jpg" alt="Karate" loading="lazy"><p>Fuera del laboratorio: artes marciales desde los cinco años (Kenpo kárate hasta 2018, compitiendo a nivel nacional e internacional de los 8 a los 17, y kárate desde entonces), guitarra y música en directo.</p></div>

@@ -549,3 +549,42 @@ ul.affil i {
     order: 0;
   }
 }
+
+/* Affiliation logos and hobby block */
+.affil-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 4px 0 12px;
+}
+.affil-logos a {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 6px 10px;
+  background: #fff;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+}
+.affil-logos img {
+  height: 30px;
+  width: auto;
+}
+.mg-hobby {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-top: 8px;
+}
+.mg-hobby img {
+  width: 96px;
+  height: 140px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+  flex: none;
+}
+.mg-hobby p {
+  margin: 0;
+}

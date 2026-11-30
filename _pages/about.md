@@ -7,6 +7,7 @@ subtitle: >
   <li><i class="fa-solid fa-graduation-cap"></i> PhD Candidate · <a href="https://grvc.us.es/">GRVC Robotics Lab</a>, University of Seville</li>
   <li><i class="fa-solid fa-flask"></i> Visiting Researcher · <a href="https://arplaboratory.github.io/">ARPL</a>, UC Berkeley (2026)</li>
   </ul>
+  <div class="affil-logos"><a href="https://www.us.es/" title="University of Seville"><img src="/assets/img/logos/us.png" alt="University of Seville"></a><a href="https://grvc.us.es/" title="GRVC Robotics Lab"><img src="/assets/img/logos/grvc.png" alt="GRVC Robotics Lab"></a><a href="https://www.berkeley.edu/" title="UC Berkeley"><img src="/assets/img/logos/berkeley.png" alt="UC Berkeley"></a><a href="https://arplaboratory.github.io/" title="Agile Robotics and Perception Lab"><img src="/assets/img/logos/arpl.png" alt="ARPL"></a></div>
   <div class="tags"><span>Aerial Robotics</span><span>Behavior Trees</span><span>Foundation Models for Robotics</span><span>Multi-UAV Systems</span><span>Field Robotics</span></div>
 
 profile:
@@ -34,4 +35,4 @@ In 2026 I spent six months as a visiting researcher at Prof. Giuseppe Loianno's 
 
 I'm interested in combining the reasoning of foundation models (LLMs, VLMs, VLAs) with interpretable, verifiable mission execution, and in perception-driven agile flight.
 
-Outside the lab: martial arts since I was five (Kenpo karate until 2018, competing at national and international level from age 8 to 17, and karate ever since), guitar, and live music.
+<div class="mg-hobby"><img src="/assets/img/karate.jpg" alt="Karate" loading="lazy"><p>Outside the lab: martial arts since I was five (Kenpo karate until 2018, competing at national and international level from age 8 to 17, and karate ever since), guitar, and live music.</p></div>
