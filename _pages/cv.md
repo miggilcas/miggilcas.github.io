@@ -1,10 +1,11 @@
 ---
 layout: page
-permalink: /cv-draft/
+permalink: /cv/
 title: CV
-description: Draft for review (not linked in the menu yet).
-nav: false
-sitemap: false
+description: Research experience, education, projects and teaching.
+nav: true
+nav_order: 3
+lang_ref: cv
 ---
 
 <div class="mg-cv">
