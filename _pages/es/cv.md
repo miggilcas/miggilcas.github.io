@@ -1,10 +1,11 @@
 ---
 layout: page
-permalink: /cv/
+permalink: /es/cv/
 title: CV
-description: Experiencia investigadora, education, projects and teaching.
+description: Experiencia investigadora, formación, proyectos y docencia.
 nav: true
 nav_order: 3
+lang: es
 lang_ref: cv
 ---
 
