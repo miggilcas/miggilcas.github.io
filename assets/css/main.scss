@@ -527,6 +527,13 @@ ul.affil i {
   opacity: 0.7;
   margin-top: 6px;
 }
+.mg-gallery.mg-figure {
+  grid-template-columns: 1fr;
+}
+.mg-gallery.mg-figure img {
+  height: auto;
+  object-fit: contain;
+}
 .mg-video {
   position: relative;
   aspect-ratio: 16 / 9;
