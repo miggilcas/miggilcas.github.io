@@ -19,4 +19,12 @@ img_fit: contain
 
 - Trabajé en autonomía guiada por lenguaje: que los LLMs y VLMs generen y fundamenten las misiones que ejecutan los robots aéreos, validado con vuelos reales.
 
-_Más detalles próximamente._
+**Prompt2Fly** · [arXiv](https://arxiv.org/abs/2612.15907) · [Web del proyecto](https://mrunaljsarvaiya.github.io/prompt2fly/) · [Vídeo](https://mrunaljsarvaiya.github.io/prompt2fly/#video)
+
+- Artículo como primer autor (preprint, en revisión): un LLM convierte una orden en lenguaje natural en un Behavior Tree reactivo construido con comportamientos de transporte aéreo validados, que ejecuta la misión, mientras que habilidades de navegación basadas en VLMs localizan el objetivo y llegan hasta él.
+- Autonomía compartida: un supervisor humano puede pausar, reanudar, corregir y confirmar las transiciones críticas para la seguridad.
+- Validado en vuelos reales con cargas suspendidas por cable, cámaras a bordo y un mecanismo de recogida magnético.
+
+<div class="mg-gallery mg-figure">
+  <figure><img src="{{ '/assets/img/projects/prompt2fly_overview.jpg' | relative_url }}" alt="Esquema de Prompt2Fly" loading="lazy"><figcaption>Esquema de Prompt2Fly: de una instrucción en lenguaje natural a un Behavior Tree generado por el LLM, con autonomía compartida (figura de la web del proyecto)</figcaption></figure>
+</div>
