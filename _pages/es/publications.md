@@ -2,7 +2,7 @@
 layout: page
 permalink: /es/publications/
 title: publicaciones
-description: Publicaciones revisadas por pares, de la más reciente a la más antigua.
+description: Publicaciones y preprints, de la más reciente a la más antigua.
 nav: true
 nav_order: 2
 lang: es
