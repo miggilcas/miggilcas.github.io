@@ -3,8 +3,23 @@
 % Publications rendered by al-folio (publications page + "selected" on the home page).
 % al-folio fields: abbr (badge), selected (home page), bibtex_show, html / pdf / code / video (buttons).
 
-% Prompt2Fly entry is kept out of this file until the ICRA 2027 decision (31 Jan 2027):
-% bibtex-ruby parses the at-sign even inside comments, so it cannot be left commented out here.
+% Prompt2Fly: public arXiv preprint. Do not name the target venue until its decision (31 Jan 2027).
+
+@article{gilcastilla2026prompt2fly,
+  abbr        = {arXiv},
+  selected    = {true},
+  bibtex_show = {true},
+  author      = {Gil-Castilla, Miguel and Sarvaiya, Mrunal and Heredia, Guillermo and Ollero, An{\'i}bal and Loianno, Giuseppe},
+  title       = {{Prompt2Fly}: An {LLM} and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation},
+  journal     = {arXiv preprint arXiv:2612.15907},
+  note        = {Under review},
+  month       = dec,
+  year        = {2026},
+  arxiv       = {2612.15907},
+  website     = {https://mrunaljsarvaiya.github.io/prompt2fly/},
+  preview     = {prompt2fly_overview.jpg},
+  abstract    = {Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires effective collaboration with human supervisors. Enabling shared autonomy for these aerial systems requires natural-language communication, interpretable task decomposition, and explicit mechanisms for human oversight of safety-critical decisions. To address these challenges, we present Prompt2Fly, a hierarchical framework that combines large language models (LLMs) and vision-language models (VLMs) to translate natural-language commands into executable aerial payload-transportation missions using egocentric robot observations. Prompt2Fly employs an LLM to generate reactive behavior trees grounded in validated aerial transportation behaviors, while extracting task-relevant context to condition VLM-based navigation skills. This architecture combines the semantic reasoning and generalization capabilities of pretrained models with the interpretability and modularity of established planning and control algorithms. We demonstrate Prompt2Fly on cable-suspended payload transportation, where the system's underactuated and coupled payload dynamics introduce multiple challenges. We validate the framework through extensive real-world experiments using onboard cameras and a magnetic pickup mechanism. The system identifies and transports payloads in various environments and under different task specifications. To the best of our knowledge, Prompt2Fly is the first system to demonstrate vision-language-based autonomous payload transportation using slung-load aerial robots.},
+}
 
 @article{gilcastilla2026modular,
   abbr        = {JINT},
